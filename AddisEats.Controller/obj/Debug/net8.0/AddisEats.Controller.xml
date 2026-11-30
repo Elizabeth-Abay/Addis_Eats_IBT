@@ -21,5 +21,45 @@
             <response code="200">Returns the matching cart.</response>
             <response code="404">Cart with the specified ID was not found.</response>
         </member>
+        <member name="T:AddisEats.DTO.CartDTO">
+            <summary>Payload sent when creating a cart/order.</summary>
+        </member>
+        <member name="P:AddisEats.DTO.CartDTO.destinationPlace">
+            <summary>Delivery area in Addis Ababa.</summary>
+            <example>Bole</example>
+        </member>
+        <member name="P:AddisEats.DTO.CartDTO.cart">
+            <summary>List of items in the cart.</summary>
+        </member>
+        <member name="T:AddisEats.DTO.OrderItemDTO">
+            <summary>Represents an item and quantity inside a cart.</summary>
+        </member>
+        <member name="P:AddisEats.DTO.OrderItemDTO.id">
+            <summary>Menu item identifier.</summary>
+            <example>menu-1</example>
+        </member>
+        <member name="P:AddisEats.DTO.OrderItemDTO.name">
+            <summary>Menu item name.</summary>
+            <example>shiro</example>
+        </member>
+        <member name="P:AddisEats.DTO.OrderItemDTO.amount">
+            <summary>Quantity requested.</summary>
+            <example>1</example>
+        </member>
+        <member name="T:AddisEats.Model.CartModel">
+            <summary>Handles persistence operations for carts.</summary>
+        </member>
+        <member name="M:AddisEats.Model.CartModel.CreateAsync(AddisEats.Entity.CartEntity,System.Threading.CancellationToken)">
+            <summary>Adds a new cart record to storage.</summary>
+        </member>
+        <member name="T:AddisEats.Model.OrderItemModel">
+            <summary>Handles read access to menu items.</summary>
+        </member>
+        <member name="M:AddisEats.Model.OrderItemModel.GetAllAsync(System.Threading.CancellationToken)">
+            <summary>Returns all available menu items.</summary>
+        </member>
+        <member name="M:AddisEats.Model.OrderItemModel.GetByNameAsync(System.String,System.Threading.CancellationToken)">
+            <summary>Finds a menu item by normalized name.</summary>
+        </member>
     </members>
 </doc>

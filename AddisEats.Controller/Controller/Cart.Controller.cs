@@ -15,7 +15,7 @@ public class CartController : ControllerBase
     private readonly ILogger<CartController> _logger;
 
 
-    public CartController(CartServiceInterface _cartService , ILogger<CartController> _logger) 
+    public CartController(CartServiceInterface _cartService, ILogger<CartController> _logger)
     {
         this._cartService = _cartService;
         this._logger = _logger;
@@ -30,9 +30,23 @@ public class CartController : ControllerBase
     [ProducesResponseType(StatusCodes.Status404NotFound)]
     public async Task<ActionResult> GetAll()
     {
+
+        var correlationId = HttpContext.TraceIdentifier;
         List<CartEntity> items = await _cartService.GetAll();
 
-        return items.Count > 0 ? Ok(items) : NotFound();
+        _logger.LogDebug("Fetching all carts for CorrelationId {CorrelationId}", correlationId);
+
+        if (items.Count > 0)
+        {
+            _logger.LogInformation("Returned {CartCount} carts for CorrelationId {CorrelationId}", items.Count, correlationId);
+            return Ok(items);
+        }
+
+        else
+        {
+            _logger.LogInformation("No carts found for CorrelationId {CorrelationId}", correlationId);
+            return NotFound();
+        };
 
     }
 
@@ -48,12 +62,27 @@ public class CartController : ControllerBase
     {
         var correlationId = HttpContext.TraceIdentifier;
 
+        int itemCount = orderNew?.cart?.Count ?? 0;
+
+        _logger.LogDebug(
+            "Creating cart with {ItemCount} items for CorrelationId {CorrelationId}",
+            itemCount, correlationId
+        );
+
         string cartId = await _cartService.CreateOrder(orderNew);
 
+        if (string.IsNullOrEmpty(cartId))
+        {
+            _logger.LogWarning("Cart creation failed for CorrelationId {CorrelationId}", correlationId);
+            return BadRequest();
+        }
+
         _logger.LogInformation(
-            "Cart has been created  cart id ${cartId} correlation id ${correlationId}",
+            "Cart created with CartId {CartId} for CorrelationId {CorrelationId}",
             cartId, correlationId
-         );
+        );
+
+
 
         return cartId != null ? Ok(cartId) : BadRequest();
     }
@@ -69,11 +98,23 @@ public class CartController : ControllerBase
     [ProducesResponseType(StatusCodes.Status404NotFound)]
     public async Task<ActionResult> GetOne(string id)
     {
-        CartEntity item =  await _cartService.GetOne(id);
 
-        return item != null ?  Ok(item) : NotFound();
+        var correlationId = HttpContext.TraceIdentifier;
+
+        _logger.LogDebug("Fetching cart {CartId} for CorrelationId {CorrelationId}", id, correlationId);
+
+        CartEntity item = await _cartService.GetOne(id);
+
+        if (item is null)
+        {
+            _logger.LogInformation("Cart {CartId} not found for CorrelationId {CorrelationId}", id, correlationId);
+            return NotFound();
+        }
+
+        _logger.LogInformation("Retrieved cart {CartId} for CorrelationId {CorrelationId}", id, correlationId);
+        return Ok(item);
+
+
+
     }
-
-
-
 }

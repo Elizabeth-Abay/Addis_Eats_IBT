@@ -32,3 +32,4 @@ C:\Users\HP\OneDrive\Desktop\Dotnety\AddisEats.Controller\obj\Debug\net8.0\Addis
 C:\Users\HP\OneDrive\Desktop\Dotnety\AddisEats.Controller\obj\Debug\net8.0\AddisEats.Controller.pdb
 C:\Users\HP\OneDrive\Desktop\Dotnety\AddisEats.Controller\obj\Debug\net8.0\AddisEats.Controller.genruntimeconfig.cache
 C:\Users\HP\OneDrive\Desktop\Dotnety\AddisEats.Controller\obj\Debug\net8.0\ref\AddisEats.Controller.dll
+C:\Users\HP\OneDrive\Desktop\Dotnety\AddisEats.Controller\obj\Debug\net8.0\AddisEats.Controller.sourcelink.json
