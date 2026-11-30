@@ -1,0 +1,6 @@
+@AddisEats.Controller_HostAddress = http://localhost:5014
+
+GET {{AddisEats.Controller_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
