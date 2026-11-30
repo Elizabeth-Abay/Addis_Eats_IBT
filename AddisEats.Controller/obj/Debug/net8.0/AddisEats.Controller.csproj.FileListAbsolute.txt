@@ -33,3 +33,12 @@ C:\Users\HP\OneDrive\Desktop\Dotnety\AddisEats.Controller\obj\Debug\net8.0\Addis
 C:\Users\HP\OneDrive\Desktop\Dotnety\AddisEats.Controller\obj\Debug\net8.0\AddisEats.Controller.genruntimeconfig.cache
 C:\Users\HP\OneDrive\Desktop\Dotnety\AddisEats.Controller\obj\Debug\net8.0\ref\AddisEats.Controller.dll
 C:\Users\HP\OneDrive\Desktop\Dotnety\AddisEats.Controller\obj\Debug\net8.0\AddisEats.Controller.sourcelink.json
+C:\Users\HP\OneDrive\Desktop\Dotnety\AddisEats.Controller\bin\Debug\net8.0\Docs\OpenApi.json
+C:\Users\HP\OneDrive\Desktop\Dotnety\AddisEats.Controller\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+C:\Users\HP\OneDrive\Desktop\Dotnety\AddisEats.Controller\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\HP\OneDrive\Desktop\Dotnety\AddisEats.Controller\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\HP\OneDrive\Desktop\Dotnety\AddisEats.Controller\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\HP\OneDrive\Desktop\Dotnety\AddisEats.Controller\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\HP\OneDrive\Desktop\Dotnety\AddisEats.Controller\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\HP\OneDrive\Desktop\Dotnety\AddisEats.Controller\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\HP\OneDrive\Desktop\Dotnety\AddisEats.Controller\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll

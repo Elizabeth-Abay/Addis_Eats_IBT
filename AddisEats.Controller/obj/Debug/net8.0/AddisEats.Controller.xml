@@ -21,6 +21,31 @@
             <response code="200">Returns the matching cart.</response>
             <response code="404">Cart with the specified ID was not found.</response>
         </member>
+        <member name="M:AddisEats.Controller.AuthController.Register(AddisEats.DTO.RegisterRequest)">
+            <summary>Registers a new user account.</summary>
+            <param name="request">Registration credentials and optional role.</param>
+            <response code="201">User registered successfully.</response>
+            <response code="400">Invalid request or username already exists.</response>
+        </member>
+        <member name="M:AddisEats.Controller.AuthController.Login(AddisEats.DTO.LoginRequest)">
+            <summary>Authenticates a user and issues a 15-minute access token and opaque refresh token.</summary>
+            <param name="request">Login credentials.</param>
+            <response code="200">Authenticated; returns access and refresh token details.</response>
+            <response code="401">Invalid credentials.</response>
+        </member>
+        <member name="M:AddisEats.Controller.AuthController.Refresh(AddisEats.DTO.RefreshTokenRequest)">
+            <summary>Rotates a single-use refresh token and issues a new token pair.</summary>
+            <param name="request">Active refresh token.</param>
+            <response code="200">Token rotated; returns new access and refresh tokens.</response>
+            <response code="401">Refresh token is invalid, expired, revoked, or already reused.</response>
+        </member>
+        <member name="M:AddisEats.Controller.AuthController.Logout(AddisEats.DTO.LogoutRequest)">
+            <summary>Revokes the provided refresh token to log out the session.</summary>
+            <param name="request">Refresh token to revoke.</param>
+            <response code="200">Logged out and refresh token revoked.</response>
+            <response code="400">Refresh token is missing.</response>
+            <response code="401">Caller is not authenticated.</response>
+        </member>
         <member name="T:AddisEats.DTO.CartDTO">
             <summary>Payload sent when creating a cart/order.</summary>
         </member>

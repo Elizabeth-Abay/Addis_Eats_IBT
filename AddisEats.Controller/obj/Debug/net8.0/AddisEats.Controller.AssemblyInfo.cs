@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("AddisEats.Controller")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2c2aa247b5e01c8f0afdfee41ab8b62340b38ae5")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+31736d71a8685b514ff6f198061b585d9f66f424")]
 [assembly: System.Reflection.AssemblyProductAttribute("AddisEats.Controller")]
 [assembly: System.Reflection.AssemblyTitleAttribute("AddisEats.Controller")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
