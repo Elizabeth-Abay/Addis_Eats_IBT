@@ -12,6 +12,7 @@ C:\Users\HP\OneDrive\Desktop\Dotnety\AddisEats.Controller\bin\Debug\net8.0\Addis
 C:\Users\HP\OneDrive\Desktop\Dotnety\AddisEats.Controller\bin\Debug\net8.0\AddisEats.Controller.runtimeconfig.json
 C:\Users\HP\OneDrive\Desktop\Dotnety\AddisEats.Controller\bin\Debug\net8.0\AddisEats.Controller.dll
 C:\Users\HP\OneDrive\Desktop\Dotnety\AddisEats.Controller\bin\Debug\net8.0\AddisEats.Controller.pdb
+C:\Users\HP\OneDrive\Desktop\Dotnety\AddisEats.Controller\bin\Debug\net8.0\AddisEats.Controller.xml
 C:\Users\HP\OneDrive\Desktop\Dotnety\AddisEats.Controller\bin\Debug\net8.0\Microsoft.OpenApi.dll
 C:\Users\HP\OneDrive\Desktop\Dotnety\AddisEats.Controller\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
 C:\Users\HP\OneDrive\Desktop\Dotnety\AddisEats.Controller\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
@@ -27,6 +28,7 @@ C:\Users\HP\OneDrive\Desktop\Dotnety\AddisEats.Controller\obj\Debug\net8.0\scope
 C:\Users\HP\OneDrive\Desktop\Dotnety\AddisEats.Controller\obj\Debug\net8.0\AddisEat.9581D603.Up2Date
 C:\Users\HP\OneDrive\Desktop\Dotnety\AddisEats.Controller\obj\Debug\net8.0\AddisEats.Controller.dll
 C:\Users\HP\OneDrive\Desktop\Dotnety\AddisEats.Controller\obj\Debug\net8.0\refint\AddisEats.Controller.dll
+C:\Users\HP\OneDrive\Desktop\Dotnety\AddisEats.Controller\obj\Debug\net8.0\AddisEats.Controller.xml
 C:\Users\HP\OneDrive\Desktop\Dotnety\AddisEats.Controller\obj\Debug\net8.0\AddisEats.Controller.pdb
 C:\Users\HP\OneDrive\Desktop\Dotnety\AddisEats.Controller\obj\Debug\net8.0\AddisEats.Controller.genruntimeconfig.cache
 C:\Users\HP\OneDrive\Desktop\Dotnety\AddisEats.Controller\obj\Debug\net8.0\ref\AddisEats.Controller.dll

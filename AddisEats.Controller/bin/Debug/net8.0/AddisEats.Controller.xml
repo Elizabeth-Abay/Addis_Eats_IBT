@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>AddisEats.Controller</name>
+    </assembly>
+    <members>
+        <member name="M:AddisEats.Controller.CartController.GetAll">
+            <summary>Gets all carts and order items.</summary>
+            <response code="200">Returns the list of carts.</response>
+            <response code="404">No carts were found.</response>
+        </member>
+        <member name="M:AddisEats.Controller.CartController.CreateOrder(AddisEats.DTO.CartDTO)">
+            <summary>Creates a new cart/order from the submitted cart payload.</summary>
+            <param name="orderNew">Cart destination and selected order items.</param>
+            <response code="200">Cart created; returns the generated cart ID.</response>
+            <response code="400">Invalid request payload or cart could not be created.</response>
+        </member>
+        <member name="M:AddisEats.Controller.CartController.GetOne(System.String)">
+            <summary>Gets a single cart by ID.</summary>
+            <param name="id">Unique cart identifier.</param>
+            <response code="200">Returns the matching cart.</response>
+            <response code="404">Cart with the specified ID was not found.</response>
+        </member>
+    </members>
+</doc>

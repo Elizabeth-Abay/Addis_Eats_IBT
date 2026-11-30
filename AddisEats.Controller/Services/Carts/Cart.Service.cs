@@ -16,11 +16,13 @@ public class CartService : CartServiceInterface
     private readonly CartModelRepositoryInterface _cartModel;
     private readonly OrderItemInterface _orderService;
 
-    public CartService(CartModelRepositoryInterface _cartModel, OrderItemInterface _orderService) 
+    public CartService(CartModelRepositoryInterface _cartModel, OrderItemInterface _orderService ) 
     { 
         this._cartModel = _cartModel;
         this._orderService = _orderService;
     }
+
+ 
 
     public async Task<List<CartEntity>> GetAll()
     {
@@ -65,6 +67,9 @@ public class CartService : CartServiceInterface
         CartEntity orderFinal = new CartEntity( totalPrice, grandTotal , deliveryFee!.Value , orderNew.destinationPlace , orders);
 
         string cartId = await _cartModel.CreateAsync(orderFinal);
+
+
+      
 
 
         return cartId;
