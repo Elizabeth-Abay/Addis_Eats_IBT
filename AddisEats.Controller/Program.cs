@@ -5,7 +5,8 @@ using Microsoft.OpenApi.Models;
 using Microsoft.AspNetCore.Authentication.JwtBearer;
 using Microsoft.IdentityModel.Tokens;
 using System.Text;
-
+using AddisEats.Authorization;
+using Microsoft.AspNetCore.Authorization;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -47,6 +48,13 @@ builder.Services
 builder.Services.AddAuthorization(
     options =>
     {
+        options.AddPolicy("AdminOnly", policy =>
+        policy.RequireRole("Admin"));
+
+        options.AddPolicy("CanAccessCart", policy =>
+        policy.RequireAuthenticatedUser()
+              .AddRequirements(new CartOwnerRequirement()));
+
         options.FallbackPolicy = new AuthorizationPolicyBuilder()
             .RequireAuthenticatedUser()
             .Build();
@@ -59,6 +67,7 @@ builder.Services.AddScoped<OrderItemInterface , OrderItemService>();
 builder.Services.AddScoped<OrderItemModelInterface, OrderItemModel>();
 builder.Services.AddScoped<TokenServiceInterface , TokenService>();
 builder.Services.AddScoped<AuthServiceInterface, AuthService>();
+builder.Services.AddSingleton<IAuthorizationHandler, CartOwnerHandler>();
 
 
 

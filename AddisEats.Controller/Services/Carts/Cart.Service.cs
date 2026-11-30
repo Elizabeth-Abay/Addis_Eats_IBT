@@ -49,7 +49,7 @@ public class CartService : CartServiceInterface
 
     }
 
-    public async Task<string> CreateOrder(CartDTO orderNew)
+    public async Task<string> CreateOrder(CartDTO orderNew , string userId)
     {
         // here we need to add the data
         // grandTotal , totalPrice , deliveryFee add ,
@@ -72,7 +72,7 @@ public class CartService : CartServiceInterface
 
         // create the entity for the model
         // not trusting the client
-        CartEntity orderFinal = new CartEntity( totalPrice, grandTotal , deliveryFee!.Value , orderNew.destinationPlace , orders);
+        CartEntity orderFinal = new CartEntity( totalPrice, grandTotal , deliveryFee!.Value , orderNew.destinationPlace , orders , userId);
 
         string cartId = await _cartModel.CreateAsync(orderFinal);
 
