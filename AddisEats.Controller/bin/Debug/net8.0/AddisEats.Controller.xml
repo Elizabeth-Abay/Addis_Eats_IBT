@@ -46,16 +46,6 @@
             <response code="400">Refresh token is missing.</response>
             <response code="401">Caller is not authenticated.</response>
         </member>
-        <member name="T:AddisEats.DTO.CartDTO">
-            <summary>Payload sent when creating a cart/order.</summary>
-        </member>
-        <member name="P:AddisEats.DTO.CartDTO.destinationPlace">
-            <summary>Delivery area in Addis Ababa.</summary>
-            <example>Bole</example>
-        </member>
-        <member name="P:AddisEats.DTO.CartDTO.cart">
-            <summary>List of items in the cart.</summary>
-        </member>
         <member name="T:AddisEats.DTO.OrderItemDTO">
             <summary>Represents an item and quantity inside a cart.</summary>
         </member>

@@ -3,6 +3,9 @@ using Microsoft.AspNetCore.Mvc;
 using AddisEats.DTO;
 using AddisEats.Service;
 
+using Microsoft.AspNetCore.RateLimiting;
+
+
 namespace AddisEats.Controller;
 
 [ApiController]
@@ -25,6 +28,7 @@ public class AuthController : ControllerBase
     /// <response code="400">Invalid request or username already exists.</response>
     [HttpPost("register")]
     [AllowAnonymous]
+    [EnableRateLimiting("fixed-auth")]
     [ProducesResponseType(typeof(object), StatusCodes.Status201Created)]
     [ProducesResponseType(StatusCodes.Status400BadRequest)]
     public async Task<ActionResult> Register([FromBody] RegisterRequest request)
@@ -55,6 +59,7 @@ public class AuthController : ControllerBase
     /// <response code="401">Invalid credentials.</response>
     [HttpPost("login")]
     [AllowAnonymous]
+    [EnableRateLimiting("fixed-auth")]
     [ProducesResponseType(typeof(AuthResponse), StatusCodes.Status200OK)]
     [ProducesResponseType(StatusCodes.Status401Unauthorized)]
     public async Task<ActionResult<AuthResponse>> Login([FromBody] LoginRequest request)
@@ -116,6 +121,7 @@ public class AuthController : ControllerBase
     /// <response code="401">Caller is not authenticated.</response>
     [HttpPost("logout")]
     [Authorize]
+    [EnableRateLimiting("fixed-auth")]
     [ProducesResponseType(StatusCodes.Status200OK)]
     [ProducesResponseType(StatusCodes.Status400BadRequest)]
     [ProducesResponseType(StatusCodes.Status401Unauthorized)]

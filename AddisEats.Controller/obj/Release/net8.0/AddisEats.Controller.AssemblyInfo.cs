@@ -11,10 +11,11 @@
 using System;
 using System.Reflection;
 
+[assembly: Microsoft.Extensions.Configuration.UserSecrets.UserSecretsIdAttribute("e2011dfc-198b-4807-bbb7-6a2f05da6798")]
 [assembly: System.Reflection.AssemblyCompanyAttribute("AddisEats.Controller")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d9dd36e030f5aad8b2744c75ab2279f2446911e6")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+df6ddf8c01607dc3dcdf731ab32392e5383a6a5e")]
 [assembly: System.Reflection.AssemblyProductAttribute("AddisEats.Controller")]
 [assembly: System.Reflection.AssemblyTitleAttribute("AddisEats.Controller")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

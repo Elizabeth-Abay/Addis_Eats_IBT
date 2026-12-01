@@ -4,10 +4,14 @@ using AddisEats.Service;
 using AddisEats.Entity;
 using AddisEats.DTO;
 using Microsoft.AspNetCore.Authorization;
-
+using Microsoft.AspNetCore.RateLimiting;
 using AddisEats.Authorization;
 
+using Microsoft.AspNetCore.RateLimiting;
+
 namespace AddisEats.Controller;
+
+
 
 [ApiController]
 [Route("/cart")]
@@ -32,6 +36,7 @@ public class CartController : ControllerBase
     /// <response code="404">No carts were found.</response>
     [HttpGet]
     [Authorize(Roles ="Admin")]
+    [EnableRateLimiting("fixed-api")]
     [ProducesResponseType(typeof(List<CartEntity>), StatusCodes.Status200OK)]
     [ProducesResponseType(StatusCodes.Status404NotFound)]
     public async Task<ActionResult> GetAll()
@@ -63,6 +68,8 @@ public class CartController : ControllerBase
     /// <response code="400">Invalid request payload or cart could not be created.</response>
     [HttpPost]
     [Authorize(Roles = "Customer,Admin")]
+    [EnableRateLimiting("fixed-api")]
+    [RequestSizeLimit(2 * 1024 * 1024)]
     [ProducesResponseType(typeof(string), StatusCodes.Status200OK)]
     [ProducesResponseType(StatusCodes.Status400BadRequest)]
     public async Task<ActionResult> CreateOrder(CartDTO orderNew)
@@ -109,7 +116,8 @@ public class CartController : ControllerBase
     /// <response code="200">Returns the matching cart.</response>
     /// <response code="404">Cart with the specified ID was not found.</response>
     [HttpGet("{id}")]
-    [Authorize(Roles = "Customer,Admin")]
+    [Authorize(Roles = "Customer,Admin,Restaurant")]
+    [EnableRateLimiting("fixed-api")]
     [ProducesResponseType(typeof(CartEntity), StatusCodes.Status200OK)]
     [ProducesResponseType(StatusCodes.Status404NotFound)]
     public async Task<ActionResult> GetOne(string id)

@@ -19,31 +19,56 @@ public class AuthService : AuthServiceInterface
         this._logger = _logger;
     }
 
-    public Task<(bool Created, string? UserId, string? Error)> RegisterAsync(RegisterRequest request)
+    public Task<(bool Created, string? UserId, string? Error)> RegisterAsync(
+    RegisterRequest request)
+{
+    var normalizedUsername =
+        request.Username.Trim().ToLowerInvariant();
+
+    var requestedRole = string.IsNullOrWhiteSpace(request.Role)
+        ? "Customer"
+        : request.Role.Trim();
+
+    if (requestedRole is not "Customer" and not "Restaurant")
     {
-        var normalizedUsername = request.Username.Trim().ToLowerInvariant();
-        var role = string.IsNullOrWhiteSpace(request.Role) ? "Customer" : request.Role.Trim();
-
-        lock (SyncLock)
-        {
-            if (UsersTable.users.Any(u => u.Username.Equals(normalizedUsername, StringComparison.OrdinalIgnoreCase)))
-            {
-                _logger.LogWarning("Registration rejected because username already exists");
-                return Task.FromResult<(bool, string?, string?)>((false, null, "Username is already taken."));
-            }
-
-            var user = new UserEntity
-            {
-                Username = normalizedUsername,
-                Role = role
-            };
-            user.PasswordHash = _tokenService.HashPassword(user, request.Password);
-
-            UsersTable.users.Add(user);
-            _logger.LogInformation("Created user record for UserId {UserId} with role {Role}", user.Id, user.Role);
-            return Task.FromResult<(bool, string?, string?)>((true, user.Id, null));
-        }
+        return Task.FromResult<(bool, string?, string?)>(
+            (false, null, "Only Customer and Restaurant roles may be registered."));
     }
+
+    lock (SyncLock)
+    {
+        if (UsersTable.users.Any(u =>
+            u.Username.Equals(
+                normalizedUsername,
+                StringComparison.OrdinalIgnoreCase)))
+        {
+            _logger.LogWarning(
+                "Registration rejected because username already exists");
+
+            return Task.FromResult<(bool, string?, string?)>(
+                (false, null, "Username is already taken."));
+        }
+
+        var user = new UserEntity
+        {
+            Username = normalizedUsername,
+            Role = requestedRole
+        };
+
+        user.PasswordHash =
+            _tokenService.HashPassword(user, request.Password);
+
+        UsersTable.users.Add(user);
+
+        _logger.LogInformation(
+            "Created user record for UserId {UserId} with role {Role}",
+            user.Id,
+            user.Role);
+
+        return Task.FromResult<(bool, string?, string?)>(
+            (true, user.Id, null));
+    }
+}
 
     public Task<(bool Success, string? UserId, AuthResponse? Response)> LoginAsync(LoginRequest request)
     {

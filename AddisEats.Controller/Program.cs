@@ -1,32 +1,51 @@
-using AddisEats.Service;
-using AddisEats.Model;
-using AddisEats.Middleware;
-using Microsoft.OpenApi.Models;
-using Microsoft.AspNetCore.Authentication.JwtBearer;
-using Microsoft.IdentityModel.Tokens;
-using System.Text;
 using AddisEats.Authorization;
+using AddisEats.Middleware;
+using AddisEats.Model;
+using AddisEats.Service;
+using Microsoft.AspNetCore.Authentication.JwtBearer;
 using Microsoft.AspNetCore.Authorization;
+using Microsoft.AspNetCore.Mvc;
+using Microsoft.AspNetCore.RateLimiting;
+using Microsoft.IdentityModel.Tokens;
+using Microsoft.OpenApi.Models;
+using System.Threading.RateLimiting;
+using System.Text;
 
 var builder = WebApplication.CreateBuilder(args);
 
-// Add services to the container.
-// Learn more about configuring Swagger/OpenAPI at https://aka.ms/aspnetcore/swashbuckle
+builder.WebHost.ConfigureKestrel(options =>
+{
+    options.AddServerHeader = false;
+    options.Limits.MaxRequestBodySize = 2 * 1024 * 1024;
+});
+
+builder.Services.Configure<JwtOptions>(
+    builder.Configuration.GetSection("Jwt"));
+
+var jwt = builder.Configuration.GetSection("Jwt").Get<JwtOptions>()
+    ?? throw new InvalidOperationException("Jwt configuration is missing.");
+
+if (string.IsNullOrWhiteSpace(jwt.SigningKey))
+{
+    throw new InvalidOperationException(
+        "JWT signing key is missing. Set Jwt__SigningKey through user secrets or environment variables.");
+}
+
+builder.Services.Configure<MvcOptions>(options =>
+{
+    options.MaxModelBindingCollectionSize = 100;
+});
+
 builder.Services.AddEndpointsApiExplorer();
-builder.Services.AddSwaggerGen(
-    options =>
+builder.Services.AddSwaggerGen(options =>
+{
+    options.SwaggerDoc("v1", new OpenApiInfo
     {
-        options.SwaggerDoc("v1", new OpenApiInfo
-        {
-            Title = "AddisEats API",
-            Version = "v1",
-            Description = "API endpoints for menu browsing, shopping carts, and order placement."
-        });
+        Title = "AddisEats API",
+        Version = "v1",
+        Description = "API endpoints for menu browsing, shopping carts, and order placement."
     });
-
-
-builder.Services.Configure<JwtOptions>(builder.Configuration.GetSection("Jwt"));
-var jwt = builder.Configuration.GetSection("Jwt").Get<JwtOptions>()!;
+});
 
 builder.Services
     .AddAuthentication(JwtBearerDefaults.AuthenticationScheme)
@@ -35,7 +54,8 @@ builder.Services
         options.TokenValidationParameters = new TokenValidationParameters
         {
             ValidateIssuerSigningKey = true,
-            IssuerSigningKey = new SymmetricSecurityKey(Encoding.UTF8.GetBytes(jwt.SigningKey)),
+            IssuerSigningKey =
+                new SymmetricSecurityKey(Encoding.UTF8.GetBytes(jwt.SigningKey)),
             ValidateIssuer = true,
             ValidIssuer = jwt.Issuer,
             ValidateAudience = true,
@@ -45,35 +65,85 @@ builder.Services
         };
     });
 
-builder.Services.AddAuthorization(
-    options =>
-    {
-        options.AddPolicy("AdminOnly", policy =>
+builder.Services.AddAuthorization(options =>
+{
+    options.AddPolicy("AdminOnly", policy =>
         policy.RequireRole("Admin"));
 
-        options.AddPolicy("CanAccessCart", policy =>
+    options.AddPolicy("CanAccessCart", policy =>
         policy.RequireAuthenticatedUser()
               .AddRequirements(new CartOwnerRequirement()));
 
-        options.FallbackPolicy = new AuthorizationPolicyBuilder()
-            .RequireAuthenticatedUser()
-            .Build();
-    });
+    options.FallbackPolicy = new AuthorizationPolicyBuilder()
+        .RequireAuthenticatedUser()
+        .Build();
+});
 
-builder.Services.AddControllers();
+var allowedOrigins = builder.Configuration
+    .GetSection("Cors:AllowedOrigins")
+    .Get<string[]>() ?? [];
+
+builder.Services.AddCors(options =>
+{
+    options.AddPolicy("Frontend", policy =>
+        policy.WithOrigins(allowedOrigins)
+              .AllowAnyHeader()
+              .AllowAnyMethod()
+              .AllowCredentials());
+});
+
+builder.Services.AddRateLimiter(options =>
+{
+    options.RejectionStatusCode = StatusCodes.Status429TooManyRequests;
+
+    options.OnRejected = (context, cancellationToken) =>
+    {
+        context.HttpContext.Response.Headers.RetryAfter = "60";
+        context.HttpContext.Response.StatusCode =
+            StatusCodes.Status429TooManyRequests;
+
+        return ValueTask.CompletedTask;
+    };
+
+    options.AddPolicy("fixed-auth", httpContext =>
+        RateLimitPartition.GetFixedWindowLimiter(
+            httpContext.Connection.RemoteIpAddress?.ToString() ?? "unknown",
+            _ => new FixedWindowRateLimiterOptions
+            {
+                PermitLimit = 10,
+                Window = TimeSpan.FromMinutes(1),
+                QueueLimit = 0,
+                QueueProcessingOrder = QueueProcessingOrder.OldestFirst,
+                AutoReplenishment = true
+            }));
+
+    options.AddPolicy("fixed-api", httpContext =>
+        RateLimitPartition.GetFixedWindowLimiter(
+            httpContext.Connection.RemoteIpAddress?.ToString() ?? "unknown",
+            _ => new FixedWindowRateLimiterOptions
+            {
+                PermitLimit = 30,
+                Window = TimeSpan.FromMinutes(1),
+                QueueLimit = 0,
+                QueueProcessingOrder = QueueProcessingOrder.OldestFirst,
+                AutoReplenishment = true
+            }));
+});
+
+builder.Services.AddControllers().ConfigureApiBehaviorOptions(options =>
+    {
+        options.SuppressMapClientErrors = false;
+    });;
 builder.Services.AddScoped<CartModelRepositoryInterface, CartModel>();
 builder.Services.AddScoped<CartServiceInterface, CartService>();
-builder.Services.AddScoped<OrderItemInterface , OrderItemService>();
+builder.Services.AddScoped<OrderItemInterface, OrderItemService>();
 builder.Services.AddScoped<OrderItemModelInterface, OrderItemModel>();
-builder.Services.AddScoped<TokenServiceInterface , TokenService>();
+builder.Services.AddScoped<TokenServiceInterface, TokenService>();
 builder.Services.AddScoped<AuthServiceInterface, AuthService>();
 builder.Services.AddSingleton<IAuthorizationHandler, CartOwnerHandler>();
 
-
-
 var app = builder.Build();
 
-// Configure the HTTP request pipeline.
 if (app.Environment.IsDevelopment())
 {
     app.UseSwagger();
@@ -82,16 +152,36 @@ if (app.Environment.IsDevelopment())
 
 app.UseMiddleware<CorrelationIdMiddleware>();
 
-app.UseHttpsRedirection();
-app.MapControllers();
-
-
-app.MapGet("/", () =>
+app.Use(async (context, next) =>
 {
-    return "Hello World";
+    context.Response.OnStarting(() =>
+    {
+        var headers = context.Response.Headers;
+
+        headers.Remove("Server");
+
+        headers["X-Content-Type-Options"] = "nosniff";
+        headers["X-Frame-Options"] = "DENY";
+        headers["Referrer-Policy"] = "no-referrer";
+        headers["X-Permitted-Cross-Domain-Policies"] = "none";
+        headers["Content-Security-Policy"] =
+            "default-src 'none'; frame-ancestors 'none'";
+        headers["Cross-Origin-Resource-Policy"] = "same-origin";
+
+        return Task.CompletedTask;
+    });
+
+    await next();
 });
 
+app.UseHttpsRedirection();
+app.UseCors("Frontend");
 
+app.UseAuthentication();
+app.UseAuthorization();
+app.UseRateLimiter();
+
+app.MapControllers();
+app.MapGet("/", () => "Hello World");
 
 app.Run();
-
