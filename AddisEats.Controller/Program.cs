@@ -133,7 +133,11 @@ builder.Services.AddRateLimiter(options =>
 builder.Services.AddControllers().ConfigureApiBehaviorOptions(options =>
     {
         options.SuppressMapClientErrors = false;
-    });;
+    });
+
+
+builder.Services.AddScoped<IFileStorage, LocalFileStorage>();
+builder.Services.AddSingleton<IUploadMetadataStore, LocalUploadMetadataStore>();
 builder.Services.AddScoped<CartModelRepositoryInterface, CartModel>();
 builder.Services.AddScoped<CartServiceInterface, CartService>();
 builder.Services.AddScoped<OrderItemInterface, OrderItemService>();
