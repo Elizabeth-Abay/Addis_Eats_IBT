@@ -1,5 +1,8 @@
 namespace AddisEats.Service.Handler;
 
+using AddisEats.Hubs;
+using Microsoft.AspNetCore.SignalR;
+
 using AddisEats.DTO;
 using AddisEats.Entity;
 using AddisEats.Events;
@@ -10,13 +13,16 @@ public sealed class OrderNotificationEventHandler : IOrderEventHandler
 {
     private readonly IEnumerable<INotificationChannel> _channels;
     private readonly ILogger<OrderNotificationEventHandler> _logger;
+    private readonly IHubContext<OrderHub> _hubContext;
 
     public OrderNotificationEventHandler(
-        IEnumerable<INotificationChannel> channels,
-        ILogger<OrderNotificationEventHandler> logger)
+    IEnumerable<INotificationChannel> channels,
+    ILogger<OrderNotificationEventHandler> logger,
+    IHubContext<OrderHub> hubContext)
     {
         _channels = channels;
         _logger = logger;
+        _hubContext = hubContext;
     }
 
     public async Task HandleAsync(OrderLifecycleEvent orderEvent, CancellationToken ct = default)
@@ -46,6 +52,16 @@ public sealed class OrderNotificationEventHandler : IOrderEventHandler
         foreach (var channel in matchingChannels)
         {
             var result = await channel.SendAsync(notification, ct);
+
+            await _hubContext.Clients
+            .Group(OrderHub.GroupName(orderEvent.OrderId))
+            .SendAsync("OrderStatusChanged", new
+            {
+                orderEvent.OrderId,
+                status = orderEvent.EventType.ToString(),
+                orderEvent.TotalAmount,
+                occurredAt = orderEvent.OccurredAt
+            }, ct);
 
             if (result.IsSuccess)
             {

@@ -64,7 +64,26 @@ builder.Services
             ValidateLifetime = true,
             ClockSkew = TimeSpan.FromSeconds(30)
         };
+
     });
+    options.Events = new JwtBearerEvents
+{
+    OnMessageReceived = context =>
+    {
+        var accessToken = context.Request.Query["access_token"];
+
+        if (!string.IsNullOrEmpty(accessToken) &&
+            context.HttpContext.Request.Path.StartsWithSegments("/hubs/orders"))
+        {
+            context.Token = accessToken;
+        }
+
+        return Task.CompletedTask;
+    }
+};
+
+
+builder.Services.AddSignalR();
 
 builder.Services.AddAuthorization(options =>
 {
@@ -191,5 +210,6 @@ app.UseRateLimiter();
 
 app.MapControllers();
 app.MapGet("/", () => "Hello World");
+app.MapHub<AddisEats.Hubs.OrderHub>("/hubs/orders");
 
 app.Run();
