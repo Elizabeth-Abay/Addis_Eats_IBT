@@ -2,10 +2,10 @@
   "ExpandedNodes": [
     "",
     "\\AddisEats.Controller",
-    "\\AddisEats.Controller\\Services",
-    "\\AddisEats.Controller\\Services\\FileStorage",
+    "\\AddisEats.Controller\\DTO",
+    "\\AddisEats.Controller\\Model\\Items",
     "\\AddisEats.Controller\\Services\\Validation"
   ],
-  "SelectedNode": "\\AddisEats.Controller\\Services\\FileStorage\\FileStorage.cs",
+  "SelectedNode": "\\AddisEats.Controller\\DTO\\Cart.DTO.cs",
   "PreviewInSolutionExplorer": false
 }

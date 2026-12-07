@@ -3,12 +3,60 @@
   "WorkspaceRootPath": "C:\\Users\\HP\\OneDrive\\Desktop\\Dotnety\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\OneDrive\\Desktop\\Dotnety\\AddisEats.Controller\\Services\\FileStorage\\FileStorage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:AddisEats.Controller\\Services\\FileStorage\\FileStorage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\OneDrive\\Desktop\\Dotnety\\AddisEats.Controller\\Services\\FileStorage\\FileStorage.Interface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:AddisEats.Controller\\Services\\FileStorage\\FileStorage.Interface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\OneDrive\\Desktop\\Dotnety\\AddisEats.Controller\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:AddisEats.Controller\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\OneDrive\\Desktop\\Dotnety\\AddisEats.Controller\\Services\\Storage\\LocalStorage.Interface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:AddisEats.Controller\\Services\\Storage\\LocalStorage.Interface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\OneDrive\\Desktop\\Dotnety\\AddisEats.Controller\\Controller\\Upload.Controller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:AddisEats.Controller\\Controller\\Upload.Controller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\OneDrive\\Desktop\\Dotnety\\AddisEats.Controller\\Services\\Storage\\LocalStorage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:AddisEats.Controller\\Services\\Storage\\LocalStorage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\OneDrive\\Desktop\\Dotnety\\AddisEats.Controller\\Model\\Items\\OrderItems.Model.Interface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:AddisEats.Controller\\Model\\Items\\OrderItems.Model.Interface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\OneDrive\\Desktop\\Dotnety\\AddisEats.Controller\\Model\\Delivery\\Delivery.Model.Interface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:AddisEats.Controller\\Model\\Delivery\\Delivery.Model.Interface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\OneDrive\\Desktop\\Dotnety\\AddisEats.Controller\\Model\\Cart\\Cart.Model.Interface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:AddisEats.Controller\\Model\\Cart\\Cart.Model.Interface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\OneDrive\\Desktop\\Dotnety\\AddisEats.Controller\\Services\\Carts\\Cart.Service.Interface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:AddisEats.Controller\\Services\\Carts\\Cart.Service.Interface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\OneDrive\\Desktop\\Dotnety\\AddisEats.Controller\\Services\\Carts\\Cart.Service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:AddisEats.Controller\\Services\\Carts\\Cart.Service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\OneDrive\\Desktop\\Dotnety\\AddisEats.Controller\\Services\\OrderItem\\OrderItem.Service.Interface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:AddisEats.Controller\\Services\\OrderItem\\OrderItem.Service.Interface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\OneDrive\\Desktop\\Dotnety\\AddisEats.Controller\\Services\\Validation\\Validation.cs||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:AddisEats.Controller\\Services\\Validation\\Validation.cs||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\OneDrive\\Desktop\\Dotnety\\AddisEats.Controller\\Controller\\Cart.Controller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:AddisEats.Controller\\Controller\\Cart.Controller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\OneDrive\\Desktop\\Dotnety\\AddisEats.Controller\\Entity\\User.Entity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -25,10 +73,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\OneDrive\\Desktop\\Dotnety\\AddisEats.Controller\\Entity\\Cart.Entity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:AddisEats.Controller\\Entity\\Cart.Entity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\OneDrive\\Desktop\\Dotnety\\AddisEats.Controller\\Controller\\Cart.Controller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:AddisEats.Controller\\Controller\\Cart.Controller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\OneDrive\\Desktop\\Dotnety\\AddisEats.Controller\\Controller\\User.Controller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -107,10 +151,6 @@
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:AddisEats.Controller\\Model\\Delivery\\Delivery.Model.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\OneDrive\\Desktop\\Dotnety\\AddisEats.Controller\\Model\\Cart\\Cart.Model.Interface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:AddisEats.Controller\\Model\\Cart\\Cart.Model.Interface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\OneDrive\\Desktop\\Dotnety\\AddisEats.Controller\\Middleware\\Correlation.Id.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:AddisEats.Controller\\Middleware\\Correlation.Id.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -126,7 +166,7 @@
       "DocumentGroups": [
         {
           "DockedHeight": 285,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Bookmark",
@@ -134,19 +174,154 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "User.Entity.cs",
-              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\Dotnety\\AddisEats.Controller\\Entity\\User.Entity.cs",
-              "RelativeDocumentMoniker": "AddisEats.Controller\\Entity\\User.Entity.cs",
-              "ToolTip": "C:\\Users\\HP\\OneDrive\\Desktop\\Dotnety\\AddisEats.Controller\\Entity\\User.Entity.cs",
-              "RelativeToolTip": "AddisEats.Controller\\Entity\\User.Entity.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "DocumentIndex": 0,
+              "Title": "FileStorage.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\Dotnety\\AddisEats.Controller\\Services\\FileStorage\\FileStorage.cs",
+              "RelativeDocumentMoniker": "AddisEats.Controller\\Services\\FileStorage\\FileStorage.cs",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\Desktop\\Dotnety\\AddisEats.Controller\\Services\\FileStorage\\FileStorage.cs",
+              "RelativeToolTip": "AddisEats.Controller\\Services\\FileStorage\\FileStorage.cs",
+              "ViewState": "AgIAAGEAAAAAAAAAAAAAAGcAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-30T21:01:03.375Z"
+              "WhenOpened": "2026-12-03T20:35:39.814Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
+              "Title": "FileStorage.Interface.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\Dotnety\\AddisEats.Controller\\Services\\FileStorage\\FileStorage.Interface.cs",
+              "RelativeDocumentMoniker": "AddisEats.Controller\\Services\\FileStorage\\FileStorage.Interface.cs",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\Desktop\\Dotnety\\AddisEats.Controller\\Services\\FileStorage\\FileStorage.Interface.cs",
+              "RelativeToolTip": "AddisEats.Controller\\Services\\FileStorage\\FileStorage.Interface.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T20:35:01.3Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "OrderItems.Model.Interface.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\Dotnety\\AddisEats.Controller\\Model\\Items\\OrderItems.Model.Interface.cs",
+              "RelativeDocumentMoniker": "AddisEats.Controller\\Model\\Items\\OrderItems.Model.Interface.cs",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\Desktop\\Dotnety\\AddisEats.Controller\\Model\\Items\\OrderItems.Model.Interface.cs",
+              "RelativeToolTip": "AddisEats.Controller\\Model\\Items\\OrderItems.Model.Interface.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T20:25:57.904Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LocalStorage.Interface.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\Dotnety\\AddisEats.Controller\\Services\\Storage\\LocalStorage.Interface.cs",
+              "RelativeDocumentMoniker": "AddisEats.Controller\\Services\\Storage\\LocalStorage.Interface.cs",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\Desktop\\Dotnety\\AddisEats.Controller\\Services\\Storage\\LocalStorage.Interface.cs",
+              "RelativeToolTip": "AddisEats.Controller\\Services\\Storage\\LocalStorage.Interface.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA4AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T20:15:29.825Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "LocalStorage.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\Dotnety\\AddisEats.Controller\\Services\\Storage\\LocalStorage.cs",
+              "RelativeDocumentMoniker": "AddisEats.Controller\\Services\\Storage\\LocalStorage.cs",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\Desktop\\Dotnety\\AddisEats.Controller\\Services\\Storage\\LocalStorage.cs",
+              "RelativeToolTip": "AddisEats.Controller\\Services\\Storage\\LocalStorage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T20:14:30.489Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Delivery.Model.Interface.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\Dotnety\\AddisEats.Controller\\Model\\Delivery\\Delivery.Model.Interface.cs",
+              "RelativeDocumentMoniker": "AddisEats.Controller\\Model\\Delivery\\Delivery.Model.Interface.cs",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\Desktop\\Dotnety\\AddisEats.Controller\\Model\\Delivery\\Delivery.Model.Interface.cs",
+              "RelativeToolTip": "AddisEats.Controller\\Model\\Delivery\\Delivery.Model.Interface.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T20:25:48.956Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Upload.Controller.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\Dotnety\\AddisEats.Controller\\Controller\\Upload.Controller.cs",
+              "RelativeDocumentMoniker": "AddisEats.Controller\\Controller\\Upload.Controller.cs",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\Desktop\\Dotnety\\AddisEats.Controller\\Controller\\Upload.Controller.cs",
+              "RelativeToolTip": "AddisEats.Controller\\Controller\\Upload.Controller.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T20:19:18.362Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\Dotnety\\AddisEats.Controller\\Program.cs",
+              "RelativeDocumentMoniker": "AddisEats.Controller\\Program.cs",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\Desktop\\Dotnety\\AddisEats.Controller\\Program.cs",
+              "RelativeToolTip": "AddisEats.Controller\\Program.cs",
+              "ViewState": "AgIAAHwAAAAAAAAAAAAAAIoAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T19:00:07.364Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Cart.Service.Interface.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\Dotnety\\AddisEats.Controller\\Services\\Carts\\Cart.Service.Interface.cs",
+              "RelativeDocumentMoniker": "AddisEats.Controller\\Services\\Carts\\Cart.Service.Interface.cs",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\Desktop\\Dotnety\\AddisEats.Controller\\Services\\Carts\\Cart.Service.Interface.cs",
+              "RelativeToolTip": "AddisEats.Controller\\Services\\Carts\\Cart.Service.Interface.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T20:23:35.694Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "OrderItem.Service.Interface.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\Dotnety\\AddisEats.Controller\\Services\\OrderItem\\OrderItem.Service.Interface.cs",
+              "RelativeDocumentMoniker": "AddisEats.Controller\\Services\\OrderItem\\OrderItem.Service.Interface.cs",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\Desktop\\Dotnety\\AddisEats.Controller\\Services\\OrderItem\\OrderItem.Service.Interface.cs",
+              "RelativeToolTip": "AddisEats.Controller\\Services\\OrderItem\\OrderItem.Service.Interface.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T20:23:13.544Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Validation.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\Dotnety\\AddisEats.Controller\\Services\\Validation\\Validation.cs",
+              "RelativeDocumentMoniker": "AddisEats.Controller\\Services\\Validation\\Validation.cs",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\Desktop\\Dotnety\\AddisEats.Controller\\Services\\Validation\\Validation.cs",
+              "RelativeToolTip": "AddisEats.Controller\\Services\\Validation\\Validation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T20:17:24.448Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
               "Title": "Cart.Service.cs",
               "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\Dotnety\\AddisEats.Controller\\Services\\Carts\\Cart.Service.cs",
               "RelativeDocumentMoniker": "AddisEats.Controller\\Services\\Carts\\Cart.Service.cs",
@@ -154,24 +329,25 @@
               "RelativeToolTip": "AddisEats.Controller\\Services\\Carts\\Cart.Service.cs",
               "ViewState": "AgIAADgAAAAAAAAAAAAYwE0AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-30T19:15:04.602Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\Dotnety\\AddisEats.Controller\\Program.cs",
-              "RelativeDocumentMoniker": "AddisEats.Controller\\Program.cs",
-              "ToolTip": "C:\\Users\\HP\\OneDrive\\Desktop\\Dotnety\\AddisEats.Controller\\Program.cs",
-              "RelativeToolTip": "AddisEats.Controller\\Program.cs",
-              "ViewState": "AgIAAJAAAAAAAAAAAAAAAJcAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-30T19:00:07.364Z",
+              "WhenOpened": "2026-11-30T19:15:04.602Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 8,
+              "Title": "Cart.Model.Interface.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\Dotnety\\AddisEats.Controller\\Model\\Cart\\Cart.Model.Interface.cs",
+              "RelativeDocumentMoniker": "AddisEats.Controller\\Model\\Cart\\Cart.Model.Interface.cs",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\Desktop\\Dotnety\\AddisEats.Controller\\Model\\Cart\\Cart.Model.Interface.cs",
+              "RelativeToolTip": "AddisEats.Controller\\Model\\Cart\\Cart.Model.Interface.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T19:44:23.3Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
               "Title": "Receipient.Entity.cs",
               "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\Dotnety\\AddisEats.Controller\\Entity\\Receipient.Entity.cs",
               "RelativeDocumentMoniker": "AddisEats.Controller\\Entity\\Receipient.Entity.cs",
@@ -179,11 +355,12 @@
               "RelativeToolTip": "AddisEats.Controller\\Entity\\Receipient.Entity.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-30T23:04:07.831Z"
+              "WhenOpened": "2026-11-30T23:04:07.831Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 17,
               "Title": "Cart.Entity.cs",
               "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\Dotnety\\AddisEats.Controller\\Entity\\Cart.Entity.cs",
               "RelativeDocumentMoniker": "AddisEats.Controller\\Entity\\Cart.Entity.cs",
@@ -191,23 +368,38 @@
               "RelativeToolTip": "AddisEats.Controller\\Entity\\Cart.Entity.cs",
               "ViewState": "AgIAAAQAAAAAAAAAAAAYwBMAAAAGAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-30T23:03:53.634Z"
+              "WhenOpened": "2026-11-30T23:03:53.634Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 13,
               "Title": "Cart.Controller.cs",
               "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\Dotnety\\AddisEats.Controller\\Controller\\Cart.Controller.cs",
               "RelativeDocumentMoniker": "AddisEats.Controller\\Controller\\Cart.Controller.cs",
               "ToolTip": "C:\\Users\\HP\\OneDrive\\Desktop\\Dotnety\\AddisEats.Controller\\Controller\\Cart.Controller.cs",
               "RelativeToolTip": "AddisEats.Controller\\Controller\\Cart.Controller.cs",
-              "ViewState": "AgIAAF8AAAAAAAAAAAAYwHAAAAAJAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-30T19:03:25.338Z"
+              "WhenOpened": "2026-11-30T19:03:25.338Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 14,
+              "Title": "User.Entity.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\Dotnety\\AddisEats.Controller\\Entity\\User.Entity.cs",
+              "RelativeDocumentMoniker": "AddisEats.Controller\\Entity\\User.Entity.cs",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\Desktop\\Dotnety\\AddisEats.Controller\\Entity\\User.Entity.cs",
+              "RelativeToolTip": "AddisEats.Controller\\Entity\\User.Entity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T21:01:03.375Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
               "Title": "Order.Entity.cs",
               "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\Dotnety\\AddisEats.Controller\\Entity\\Order.Entity.cs",
               "RelativeDocumentMoniker": "AddisEats.Controller\\Entity\\Order.Entity.cs",
@@ -215,11 +407,12 @@
               "RelativeToolTip": "AddisEats.Controller\\Entity\\Order.Entity.cs",
               "ViewState": "AgIAAAEAAAAAAAAAAAAYwA4AAAAGAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-30T21:31:33.004Z"
+              "WhenOpened": "2026-11-30T21:31:33.004Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 18,
               "Title": "User.Controller.cs",
               "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\Dotnety\\AddisEats.Controller\\Controller\\User.Controller.cs",
               "RelativeDocumentMoniker": "AddisEats.Controller\\Controller\\User.Controller.cs",
@@ -227,11 +420,12 @@
               "RelativeToolTip": "AddisEats.Controller\\Controller\\User.Controller.cs",
               "ViewState": "AgIAAHcAAAAAAAAAAAAAAH4AAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-30T21:02:10.929Z"
+              "WhenOpened": "2026-11-30T21:02:10.929Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 19,
               "Title": "appsettings.json",
               "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\Dotnety\\AddisEats.Controller\\appsettings.json",
               "RelativeDocumentMoniker": "AddisEats.Controller\\appsettings.json",
@@ -239,11 +433,12 @@
               "RelativeToolTip": "AddisEats.Controller\\appsettings.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAASAQAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-11-30T21:10:53.145Z"
+              "WhenOpened": "2026-11-30T21:10:53.145Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 20,
               "Title": "Token.Service.cs",
               "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\Dotnety\\AddisEats.Controller\\Services\\Token\\Token.Service.cs",
               "RelativeDocumentMoniker": "AddisEats.Controller\\Services\\Token\\Token.Service.cs",
@@ -251,11 +446,12 @@
               "RelativeToolTip": "AddisEats.Controller\\Services\\Token\\Token.Service.cs",
               "ViewState": "AgIAABcAAAAAAAAAAAAAAC4AAAA2AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-30T21:08:16.795Z"
+              "WhenOpened": "2026-11-30T21:08:16.795Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 21,
               "Title": "Auth.DTO.cs",
               "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\Dotnety\\AddisEats.Controller\\DTO\\Auth.DTO.cs",
               "RelativeDocumentMoniker": "AddisEats.Controller\\DTO\\Auth.DTO.cs",
@@ -263,11 +459,12 @@
               "RelativeToolTip": "AddisEats.Controller\\DTO\\Auth.DTO.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-30T21:09:18.57Z"
+              "WhenOpened": "2026-11-30T21:09:18.57Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 23,
               "Title": "User.Table.cs",
               "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\Dotnety\\AddisEats.Controller\\Data\\User.Table.cs",
               "RelativeDocumentMoniker": "AddisEats.Controller\\Data\\User.Table.cs",
@@ -275,11 +472,12 @@
               "RelativeToolTip": "AddisEats.Controller\\Data\\User.Table.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAoAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-30T22:13:28.505Z"
+              "WhenOpened": "2026-11-30T22:13:28.505Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 22,
               "Title": "AuthService.cs",
               "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\Dotnety\\AddisEats.Controller\\Services\\Auth\\AuthService.cs",
               "RelativeDocumentMoniker": "AddisEats.Controller\\Services\\Auth\\AuthService.cs",
@@ -287,11 +485,12 @@
               "RelativeToolTip": "AddisEats.Controller\\Services\\Auth\\AuthService.cs",
               "ViewState": "AgIAAAwAAAAAAAAAAAAAABwAAAAgAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-30T21:29:36.895Z"
+              "WhenOpened": "2026-11-30T21:29:36.895Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 24,
               "Title": "Order.Table.cs",
               "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\Dotnety\\AddisEats.Controller\\Data\\Order.Table.cs",
               "RelativeDocumentMoniker": "AddisEats.Controller\\Data\\Order.Table.cs",
@@ -299,11 +498,12 @@
               "RelativeToolTip": "AddisEats.Controller\\Data\\Order.Table.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-30T19:09:06.185Z"
+              "WhenOpened": "2026-11-30T19:09:06.185Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 25,
               "Title": "AuthServiceInterface.cs",
               "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\Dotnety\\AddisEats.Controller\\Services\\Auth\\AuthServiceInterface.cs",
               "RelativeDocumentMoniker": "AddisEats.Controller\\Services\\Auth\\AuthServiceInterface.cs",
@@ -311,11 +511,12 @@
               "RelativeToolTip": "AddisEats.Controller\\Services\\Auth\\AuthServiceInterface.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAlAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-30T21:29:49.562Z"
+              "WhenOpened": "2026-11-30T21:29:49.562Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 27,
               "Title": "Token.Service.Interface.cs",
               "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\Dotnety\\AddisEats.Controller\\Services\\Token\\Token.Service.Interface.cs",
               "RelativeDocumentMoniker": "AddisEats.Controller\\Services\\Token\\Token.Service.Interface.cs",
@@ -323,11 +524,12 @@
               "RelativeToolTip": "AddisEats.Controller\\Services\\Token\\Token.Service.Interface.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAmAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-30T21:08:33.415Z"
+              "WhenOpened": "2026-11-30T21:08:33.415Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 26,
               "Title": "RefreshToken.Entity.cs",
               "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\Dotnety\\AddisEats.Controller\\Entity\\RefreshToken.Entity.cs",
               "RelativeDocumentMoniker": "AddisEats.Controller\\Entity\\RefreshToken.Entity.cs",
@@ -335,11 +537,12 @@
               "RelativeToolTip": "AddisEats.Controller\\Entity\\RefreshToken.Entity.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-30T21:12:13.194Z"
+              "WhenOpened": "2026-11-30T21:12:13.194Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 28,
               "Title": "User.DTO.cs",
               "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\Dotnety\\AddisEats.Controller\\DTO\\User.DTO.cs",
               "RelativeDocumentMoniker": "AddisEats.Controller\\DTO\\User.DTO.cs",
@@ -347,11 +550,12 @@
               "RelativeToolTip": "AddisEats.Controller\\DTO\\User.DTO.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-30T21:04:31.238Z"
+              "WhenOpened": "2026-11-30T21:04:31.238Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
+              "DocumentIndex": 29,
               "Title": "Readme.md",
               "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\Dotnety\\AddisEats.Controller\\Readme.md",
               "RelativeDocumentMoniker": "AddisEats.Controller\\Readme.md",
@@ -359,11 +563,12 @@
               "RelativeToolTip": "AddisEats.Controller\\Readme.md",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABcAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
-              "WhenOpened": "2026-11-30T20:22:38.686Z"
+              "WhenOpened": "2026-11-30T20:22:38.686Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
+              "DocumentIndex": 30,
               "Title": "OpenApi.json",
               "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\Dotnety\\AddisEats.Controller\\Docs\\OpenApi.json",
               "RelativeDocumentMoniker": "AddisEats.Controller\\Docs\\OpenApi.json",
@@ -371,11 +576,12 @@
               "RelativeToolTip": "AddisEats.Controller\\Docs\\OpenApi.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAZAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-11-30T20:21:49.36Z"
+              "WhenOpened": "2026-11-30T20:21:49.36Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 23,
+              "DocumentIndex": 34,
               "Title": "OrderItems.Model.cs",
               "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\Dotnety\\AddisEats.Controller\\Model\\Items\\OrderItems.Model.cs",
               "RelativeDocumentMoniker": "AddisEats.Controller\\Model\\Items\\OrderItems.Model.cs",
@@ -383,11 +589,12 @@
               "RelativeToolTip": "AddisEats.Controller\\Model\\Items\\OrderItems.Model.cs",
               "ViewState": "AgIAABsAAAAAAAAAAAAAACcAAAB1AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-30T19:52:56.714Z"
+              "WhenOpened": "2026-11-30T19:52:56.714Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 24,
+              "DocumentIndex": 35,
               "Title": "OrderItem.Service.cs",
               "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\Dotnety\\AddisEats.Controller\\Services\\OrderItem\\OrderItem.Service.cs",
               "RelativeDocumentMoniker": "AddisEats.Controller\\Services\\OrderItem\\OrderItem.Service.cs",
@@ -395,11 +602,12 @@
               "RelativeToolTip": "AddisEats.Controller\\Services\\OrderItem\\OrderItem.Service.cs",
               "ViewState": "AgIAADAAAAAAAAAAAAAAADkAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-30T19:53:22.954Z"
+              "WhenOpened": "2026-11-30T19:53:22.954Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 20,
+              "DocumentIndex": 31,
               "Title": "Cart.Model.cs",
               "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\Dotnety\\AddisEats.Controller\\Model\\Cart\\Cart.Model.cs",
               "RelativeDocumentMoniker": "AddisEats.Controller\\Model\\Cart\\Cart.Model.cs",
@@ -407,11 +615,12 @@
               "RelativeToolTip": "AddisEats.Controller\\Model\\Cart\\Cart.Model.cs",
               "ViewState": "AgIAAAkAAAAAAAAAAAAAADEAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-30T19:52:35.491Z"
+              "WhenOpened": "2026-11-30T19:52:35.491Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 25,
+              "DocumentIndex": 36,
               "Title": "Delivery.Model.cs",
               "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\Dotnety\\AddisEats.Controller\\Model\\Delivery\\Delivery.Model.cs",
               "RelativeDocumentMoniker": "AddisEats.Controller\\Model\\Delivery\\Delivery.Model.cs",
@@ -419,23 +628,12 @@
               "RelativeToolTip": "AddisEats.Controller\\Model\\Delivery\\Delivery.Model.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAEAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-30T19:52:51.505Z"
+              "WhenOpened": "2026-11-30T19:52:51.505Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 26,
-              "Title": "Cart.Model.Interface.cs",
-              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\Dotnety\\AddisEats.Controller\\Model\\Cart\\Cart.Model.Interface.cs",
-              "RelativeDocumentMoniker": "AddisEats.Controller\\Model\\Cart\\Cart.Model.Interface.cs",
-              "ToolTip": "C:\\Users\\HP\\OneDrive\\Desktop\\Dotnety\\AddisEats.Controller\\Model\\Cart\\Cart.Model.Interface.cs",
-              "RelativeToolTip": "AddisEats.Controller\\Model\\Cart\\Cart.Model.Interface.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-30T19:44:23.3Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 28,
+              "DocumentIndex": 38,
               "Title": "Cart.Table.cs",
               "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\Dotnety\\AddisEats.Controller\\Data\\Cart.Table.cs",
               "RelativeDocumentMoniker": "AddisEats.Controller\\Data\\Cart.Table.cs",
@@ -443,11 +641,12 @@
               "RelativeToolTip": "AddisEats.Controller\\Data\\Cart.Table.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-30T19:09:04.492Z"
+              "WhenOpened": "2026-11-30T19:09:04.492Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 21,
+              "DocumentIndex": 32,
               "Title": "Order.DTO.cs",
               "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\Dotnety\\AddisEats.Controller\\DTO\\Order.DTO.cs",
               "RelativeDocumentMoniker": "AddisEats.Controller\\DTO\\Order.DTO.cs",
@@ -455,11 +654,12 @@
               "RelativeToolTip": "AddisEats.Controller\\DTO\\Order.DTO.cs",
               "ViewState": "AgIAABYAAAAAAAAAAAAAABIAAAAcAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-30T19:08:08.749Z"
+              "WhenOpened": "2026-11-30T19:08:08.749Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 22,
+              "DocumentIndex": 33,
               "Title": "Cart.DTO.cs",
               "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\Dotnety\\AddisEats.Controller\\DTO\\Cart.DTO.cs",
               "RelativeDocumentMoniker": "AddisEats.Controller\\DTO\\Cart.DTO.cs",
@@ -467,11 +667,12 @@
               "RelativeToolTip": "AddisEats.Controller\\DTO\\Cart.DTO.cs",
               "ViewState": "AgIAAAMAAAAAAAAAAAAAAA0AAAA1AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-30T19:04:31.925Z"
+              "WhenOpened": "2026-11-30T19:04:31.925Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 27,
+              "DocumentIndex": 37,
               "Title": "Correlation.Id.cs",
               "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\Dotnety\\AddisEats.Controller\\Middleware\\Correlation.Id.cs",
               "RelativeDocumentMoniker": "AddisEats.Controller\\Middleware\\Correlation.Id.cs",
@@ -479,11 +680,8 @@
               "RelativeToolTip": "AddisEats.Controller\\Middleware\\Correlation.Id.cs",
               "ViewState": "AgIAABYAAAAAAAAAAAAAABsAAAADAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-30T19:02:17.336Z"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+              "WhenOpened": "2026-11-30T19:02:17.336Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Bookmark",

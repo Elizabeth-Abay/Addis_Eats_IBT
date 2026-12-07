@@ -2,6 +2,7 @@ using AddisEats.Authorization;
 using AddisEats.Middleware;
 using AddisEats.Model;
 using AddisEats.Service;
+using AddisEats.Service.Handler;
 using Microsoft.AspNetCore.Authentication.JwtBearer;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
@@ -145,6 +146,9 @@ builder.Services.AddScoped<OrderItemModelInterface, OrderItemModel>();
 builder.Services.AddScoped<TokenServiceInterface, TokenService>();
 builder.Services.AddScoped<AuthServiceInterface, AuthService>();
 builder.Services.AddSingleton<IAuthorizationHandler, CartOwnerHandler>();
+builder.Services.AddScoped<INotificationChannel, SmsNotification>();
+builder.Services.AddScoped<INotificationChannel, EmailNotification>();
+builder.Services.AddScoped<IOrderEventHandler , OrderNotificationEventHandler>();
 
 var app = builder.Build();
 

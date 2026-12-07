@@ -13,4 +13,7 @@ public class CartDTO
     [MinLength(1)]
     [MaxLength(100)]
     public List<OrderItemDTO> cart { get; set; } = [];
+
+
+    public string channelPreference { get; set; } = "Sms";
 }
